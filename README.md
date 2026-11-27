@@ -4,8 +4,11 @@ API data pipelines, telemetry trackers, and terminal ASCII visualizations built 
 
 ## Projects
 
-* **`iss_tracker.py`:** Fetches live orbital telemetry (latitude, longitude, altitude, and velocity) for the International Space Station and plots its real-time position on an ASCII world coordinate grid.
+* **`weather_lab.py`:** Fetches live atmospheric telemetry (temperature, humidity, wind speed, and 24-hour forecast) from the Open-Meteo REST API and renders an ASCII temperature bar chart in the terminal.
 
 ## Quick Start
+
+
+
 
 
